@@ -11,7 +11,7 @@ const cvData = {
   ],
 
   "skills": [
-    { "group": "Mobile Development", "items": ["Flutter", "Dart", "Android", "iOS", "Play Store Publishing"] },
+    { "group": "Mobile Development", "items": ["Kotlin", "Jetpack Compose", "Flutter", "Dart", "Android", "iOS", "Play Store"] },
     { "group": "Architecture & State", "items": ["Clean Architecture", "MVVM", "Stacked", "Riverpod", "BLoC", "Provider"] },
     { "group": "Financial Applications", "items": ["Digital Wallets", "Lending", "IFB Financing", "KYC", "Payments", "White-Label Apps"] },
     { "group": "Backend & Integration", "items": ["REST APIs", "NestJS", "Firebase", "Supabase", "PostgreSQL", "Redis", "Docker"] },
@@ -43,7 +43,7 @@ const cvData = {
     { "name": "Amharic", "level": "Native" },
     { "name": "English", "level": "Proficient" }
   ],
-  "summary": "Senior mobile developer and former mobile team lead building Flutter applications across financial services, commerce and ERP. Experience spans digital wallets, lending, partner-bank integrations and reusable white-label architecture. Delivered HuluBeje, a super app with 10k+ downloads, alongside POS, delivery and TV applications.",
+  "summary": "Senior mobile developer and former mobile team lead building Android and Flutter applications across financial services, productivity, commerce and ERP. Experience spans digital wallets, lending, partner-bank integrations and reusable white-label architecture. Delivered HuluBeje, a super app with 10k+ downloads, alongside POS, delivery and TV applications.",
 
   "experience": [
     {
@@ -74,6 +74,22 @@ const cvData = {
 
   "projects": [
     {
+      "name": "Organic | Mindfulness & Daily Habits",
+      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
+      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
+      ]
+    },
+    {
+      "name": "Yaz | Read-It-Later Link Saver",
+      "desc": "Minimalist link saver capturing URLs from any app with scheduled reminders to help users revisit saved reads.",
+      "stack": "Android · Kotlin · Jetpack Compose · Room",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.yaz" }
+      ]
+    },
+    {
       "name": "Berhan Derash (Loan App)",
       "desc": "Mobile financing application supporting cash loans, salary advances and school loans.",
       "stack": "Mobile Financing · Loan Application Flows",
@@ -88,18 +104,6 @@ const cvData = {
       "links": [
         { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.kachadfs.customer&pli=1" }
       ]
-    },
-    {
-      "name": "IFB Financing App",
-      "desc": "Interest-free financing application with multi-bank finance requests, integrated wallet and KYC flows.",
-      "stack": "Flutter · Finance Request Flows · Bank Integrations",
-      "links": []
-    },
-    {
-      "name": "Partner Bank Wallet Apps",
-      "desc": "Independently deployed bank wallets with partner branding, onboarding, KYC and payments.",
-      "stack": "Flutter · White-Label Architecture",
-      "links": []
     },
     {
       "name": "HuluBeje Super App",

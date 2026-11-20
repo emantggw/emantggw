@@ -13,3 +13,16 @@
   --tag-bg: #ffffff;
   --tag-border: #d8d8dc;
 }
+
+html, body { line-height: 1.3; }
+.page { padding: 7mm 10mm; }
+.cv-header { padding-bottom: 2.2mm; }
+.body { margin-top: 2.2mm; }
+.sb-section { margin-bottom: 2.2mm; }
+.skill-group { margin-bottom: 1.8mm; }
+.cert-item { margin-bottom: 1.4mm; }
+.main-section { margin-bottom: 2.2mm; }
+.job { margin-bottom: 2mm; }
+.proj { margin-bottom: 1.3mm; }
+.proj-stack { margin-top: 0.3mm; }
+.proj-links { margin-top: 0.3mm; }

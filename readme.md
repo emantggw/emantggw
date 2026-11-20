@@ -4,7 +4,7 @@
 
 **Mobile Developer & Full-Stack Engineer** · Addis Ababa, Ethiopia
 
-I build Flutter applications and architect backend systems with NestJS, Firebase, Supabase, and Redis. My work spans digital wallets, financing, commerce, ERP integrations, and Telegram platforms, with a focus on modular APIs, reliable background jobs, and maintainable architecture.
+I build Android and Flutter applications and architect backend systems with NestJS, Firebase, Supabase, and Redis. My work spans digital wallets, financing, commerce, ERP integrations, and Telegram platforms, with a focus on modular APIs, reliable background jobs, and maintainable architecture.
 
 [LinkedIn](https://linkedin.com/in/emantggw) · [Telegram](https://t.me/emantggw) · [Email](mailto:emantweb@gmail.com) · [Medium](https://medium.com/@emantggw) · [Dev.to](https://dev.to/emantggw) · [X](https://x.com/emantggw) · [LeetCode](https://leetcode.com/u/emantggw/)
 
@@ -12,11 +12,31 @@ I build Flutter applications and architect backend systems with NestJS, Firebase
 
 - **Backend:** NestJS, Node.js, TypeScript, Python, REST APIs, Telegram Bot API, Telegraf
 - **Data & infrastructure:** Firebase / Firestore, Supabase, PostgreSQL, Redis, Bull / BullMQ, Docker, Nginx, CI/CD
-- **Mobile:** Flutter, Dart, Android, Riverpod, BLoC, Stacked, MVVM, Clean Architecture
+- **Mobile:** Android (Kotlin, Jetpack Compose), Flutter, Dart, Riverpod, BLoC, Stacked, MVVM, Clean Architecture
 - **Web:** Flutter Web, Next.js (Intermediate)
 - **Engineering:** API design, data modeling, caching, automated testing, code review, team mentorship
 
 ## Featured Projects
+
+### Organic
+
+<img src="assets/organic_logo.png" alt="Organic logo" width="64">
+
+**Mindfulness, habit-building, and focus application** built to help users step back from digital noise, calm their minds, and take their focus back through strict breathing sessions and daily micro-lessons. Daily content is inspired by foundational books including *Atomic Habits* by James Clear, *Deep Work* by Cal Newport, *The Power of Habit* by Charles Duhigg, *Tiny Habits* by BJ Fogg, and *Peak Mind* by Amishi Jha, alongside research and real-life insights. These valuable ideas are distilled into simple, practical daily lessons that help users build better habits, improve focus, strengthen discipline, and grow personally, one day at a time.
+
+- **Stack:** Android, Kotlin, Jetpack Compose, Clean Architecture, Coroutines, Flow, Room, DataStore
+- **Key highlights:** Structured daily lessons, strict distraction-free breathing timer with leave warnings, milestone certificates, and 100% offline-first architecture
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.organic)
+
+### Yaz
+
+<img src="assets/yaz_logo.png" alt="Yaz logo" width="64">
+
+**Minimalist read-it-later link saver** that captures links shared from any application and reminds users to revisit them later. Designed to eliminate bookmark clutter and ensure valuable reads are never lost or forgotten.
+
+- **Stack:** Android, Kotlin, Jetpack Compose, Room, WorkManager, Material Design 3
+- **Key highlights:** One-tap share target ingestion, clean reading backlog, and scheduled reminder notifications
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.yaz)
 
 ### Asayew
 

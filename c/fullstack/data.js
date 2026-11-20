@@ -15,7 +15,7 @@ const cvData = {
     { "group": "Data Platforms", "items": ["Firebase / Firestore", "Supabase", "PostgreSQL", "Redis", "Data Modeling", "Caching"] },
     { "group": "Infrastructure & Delivery", "items": ["Bull / BullMQ", "Docker", "Ubuntu VPS", "CI/CD", "Automated Testing", "Code Review"] },
     { "group": "Python & Automation", "items": ["Python", "Flask", "Telegraf", "Telegram Bot API", "MTProto", "SVM / BERT"] },
-    { "group": "Web & Mobile", "items": ["Flutter", "Dart", "Flutter Web", "Next.js (Intermediate)"] }
+    { "group": "Web & Mobile", "items": ["Android (Kotlin, Compose)", "Flutter", "Dart", "Next.js (Intermediate)"] }
   ],
 
   "packages": [
@@ -89,16 +89,26 @@ const cvData = {
       ]
     },
     {
-      "name": "Dispatcher API",
-      "desc": "Order lifecycle and dispatch engine matching HuluBeje orders to eligible drivers, from placement through delivery and review.",
-      "stack": "NestJS · Supabase · Redis",
+      "name": "Dispatcher & Red Cache APIs",
+      "desc": "Order dispatch engine and real-time seat caching services connecting HuluBeje with cinema ERP and last-mile delivery drivers.",
+      "stack": "NestJS · Redis · Supabase",
       "links": []
     },
     {
-      "name": "Red Cache",
-      "desc": "Real-time seat management, movie notifications and weekly chart reports connecting HuluBeje with Cinema ERP POS.",
-      "stack": "NestJS · Redis",
-      "links": []
+      "name": "Organic | Mindfulness & Daily Habits",
+      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
+      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
+      ]
+    },
+    {
+      "name": "Yaz | Read-It-Later Link Saver",
+      "desc": "Minimalist link saver capturing URLs from any app with scheduled reminders to help users revisit saved reads.",
+      "stack": "Android · Kotlin · Jetpack Compose · Room",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.yaz" }
+      ]
     },
     {
       "name": "HuluBeje Super App",
