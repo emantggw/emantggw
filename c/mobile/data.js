@@ -74,30 +74,6 @@ const cvData = {
 
   "projects": [
     {
-      "name": "Organic | Mindfulness & Daily Habits",
-      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
-      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
-      "links": [
-        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
-      ]
-    },
-    {
-      "name": "Yaz | Read-It-Later Link Saver",
-      "desc": "Minimalist link saver capturing URLs from any app with scheduled reminders to help users revisit saved reads.",
-      "stack": "Android · Kotlin · Jetpack Compose · Room",
-      "links": [
-        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.yaz" }
-      ]
-    },
-    {
-      "name": "Berhan Derash (Loan App)",
-      "desc": "Mobile financing application supporting cash loans, salary advances and school loans.",
-      "stack": "Mobile Financing · Loan Application Flows",
-      "links": [
-        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing" }
-      ]
-    },
-    {
       "name": "Kacha Mobile App",
       "desc": "Digital wallet and payment application serving thousands of Kacha DFS users.",
       "stack": "Flutter · Firebase · FinTech",
@@ -119,6 +95,30 @@ const cvData = {
       "desc": "Android point-of-sale application integrating merchant sales, ERP workflows and receipt printing.",
       "stack": "Flutter · Android (Java) · ERP",
       "links": []
+    },
+    {
+      "name": "Berhan Derash (Loan App)",
+      "desc": "Mobile financing application supporting cash loans, salary advances and school loans.",
+      "stack": "Mobile Financing · Loan Application Flows",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing" }
+      ]
+    },
+    {
+      "name": "Yaz | Read-It-Later Link Saver",
+      "desc": "Minimalist link saver capturing URLs from any app with scheduled reminders to help users revisit saved reads.",
+      "stack": "Android · Kotlin · Jetpack Compose · Room",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.yaz" }
+      ]
+    },
+    {
+      "name": "Organic | Mindfulness & Daily Habits",
+      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
+      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
+      ]
     }
   ],
 

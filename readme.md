@@ -16,51 +16,7 @@ I build Android and Flutter applications and architect backend systems with Nest
 - **Web:** Flutter Web, Next.js (Intermediate)
 - **Engineering:** API design, data modeling, caching, automated testing, code review, team mentorship
 
-## Featured Projects
-
-### Organic
-
-<img src="assets/organic_logo.png" alt="Organic logo" width="64">
-
-**Mindfulness, habit-building, and focus application** built to help users step back from digital noise, calm their minds, and take their focus back through strict breathing sessions and daily micro-lessons. Daily content is inspired by foundational books including *Atomic Habits* by James Clear, *Deep Work* by Cal Newport, *The Power of Habit* by Charles Duhigg, *Tiny Habits* by BJ Fogg, and *Peak Mind* by Amishi Jha, alongside research and real-life insights. These valuable ideas are distilled into simple, practical daily lessons that help users build better habits, improve focus, strengthen discipline, and grow personally, one day at a time.
-
-- **Stack:** Android, Kotlin, Jetpack Compose, Clean Architecture, Coroutines, Flow, Room, DataStore
-- **Key highlights:** Structured daily lessons, strict distraction-free breathing timer with leave warnings, milestone certificates, and 100% offline-first architecture
-- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.organic)
-
-### Yaz
-
-<img src="assets/yaz_logo.png" alt="Yaz logo" width="64">
-
-**Minimalist read-it-later link saver** that captures links shared from any application and reminds users to revisit them later. Designed to eliminate bookmark clutter and ensure valuable reads are never lost or forgotten.
-
-- **Stack:** Android, Kotlin, Jetpack Compose, Room, WorkManager, Material Design 3
-- **Key highlights:** One-tap share target ingestion, clean reading backlog, and scheduled reminder notifications
-- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.yaz)
-
-### Asayew
-
-<img src="assets/asayew_logo_light.gif" alt="Asayew animated eye logo on an off-white background" width="88">
-
-**Telegram advertising marketplace** connecting channel owners and advertisers. A modular NestJS backend supports wallet-based ad purchases, Firestore transactions, Redis caching, and Bull jobs for automated publishing, pin scheduling, and expiry. The Next.js frontend provides role-based dashboards with English and Amharic interfaces.
-
-- **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
-- **Frontend:** Next.js, React, Tailwind CSS, shadcn/ui, next-intl
-- **Explore:** [Website](https://asayew.com) · [Telegram bot](https://t.me/asayew_bot)
-
-### Josad
-
-<img src="assets/josad_logo.gif" alt="Josad logo" width="64">
-
-**AI-powered job discovery and recruitment platform** connecting employers and job seekers across the web and Telegram. Collects listings from Telegram channels and external job boards, categorizes them, and shares relevant opportunities with topic-based channels. Supports employer job posting, verification, resume submissions, application tracking, and candidate shortlisting.
-
-Architected a modular NestJS backend with Firebase / Firestore, Redis caching, and Bull-powered background processing. A separate Python service handles job classification, while an independent Telegram retrieval service collects listings. Next.js portals serve applicants, employers, and administrators, alongside Flutter clients and Telegram bots.
-
-- **Community:** 15k+ Telegram members
-- **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
-- **ML & ingestion:** Python, Flask, scikit-learn, MiniLM, SVM, Telegram retrieval API
-- **Clients:** Next.js, React, Flutter, Telegram bots and Mini Apps
-- **Explore:** [Website](https://josad.net) · [Telegram community](https://t.me/josad_software)
+## Professional Projects
 
 ### Kacha
 
@@ -70,14 +26,6 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 
 - **Stack:** Flutter, Firebase, financial-provider APIs
 - **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.kachadfs.customer)
-
-### Berhan Derash (Loan App)
-
-<img src="assets/berhan_derash_logo.png" alt="Berhan Derash logo" width="64">
-
-**Mobile financing application** supporting cash loans, salary advances, and school loans.
-
-- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing)
 
 ### HuluBeje
 
@@ -96,6 +44,14 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 
 - **Stack:** Flutter, Android (Java), ERP integration
 
+### Berhan Derash (Loan App)
+
+<img src="assets/berhan_derash_logo.png" alt="Berhan Derash logo" width="64">
+
+**Mobile financing application** supporting cash loans, salary advances, and school loans.
+
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing)
+
 ### More Applications
 
 - **[HuluBeje Delivery Driver](https://play.google.com/store/apps/details?id=com.redcloud.hulubeje_delivery_driver):** Order management and real-time delivery updates, built with Flutter, NestJS, and Supabase.
@@ -104,6 +60,52 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 - **Kitchen Display:** Flutter TV application for receiving kitchen orders and tracking their completion.
 - **[Flintstone Invest](https://play.google.com/store/apps/details?id=com.flintstone.invest&hl=en):** Investment management application with 10k+ downloads.
 - **Nexy Parent:** Mobile application helping parents follow students' progress.
+
+## Featured Projects
+
+### Josad
+
+<img src="assets/josad_logo.gif" alt="Josad logo" width="64">
+
+**AI-powered job discovery and recruitment platform** connecting employers and job seekers across the web and Telegram. Collects listings from Telegram channels and external job boards, categorizes them, and shares relevant opportunities with topic-based channels. Supports employer job posting, verification, resume submissions, application tracking, and candidate shortlisting.
+
+Architected a modular NestJS backend with Firebase / Firestore, Redis caching, and Bull-powered background processing. A separate Python service handles job classification, while an independent Telegram retrieval service collects listings. Next.js portals serve applicants, employers, and administrators, alongside Flutter clients and Telegram bots.
+
+- **Community:** 20k+ Telegram members
+- **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
+- **ML & ingestion:** Python, Flask, scikit-learn, MiniLM, SVM, Telegram retrieval API
+- **Clients:** Next.js, React, Flutter, Telegram bots and Mini Apps
+- **Explore:** [Website](https://josad.net) · [Telegram community](https://t.me/josad_software)
+
+### Asayew
+
+<img src="assets/asayew_logo_light.gif" alt="Asayew animated eye logo on an off-white background" width="88">
+
+**Telegram advertising marketplace** connecting channel owners and advertisers. A modular NestJS backend supports wallet-based ad purchases, Firestore transactions, Redis caching, and Bull jobs for automated publishing, pin scheduling, and expiry. The Next.js frontend provides role-based dashboards with English and Amharic interfaces.
+
+- **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
+- **Frontend:** Next.js, React, Tailwind CSS, shadcn/ui, next-intl
+- **Explore:** [Website](https://asayew.com) · [Telegram bot](https://t.me/asayew_bot)
+
+### Yaz
+
+<img src="assets/yaz_logo.png" alt="Yaz logo" width="64">
+
+**Minimalist read-it-later link saver** that captures links shared from any application and reminds users to revisit them later. Designed to eliminate bookmark clutter and ensure valuable reads are never lost or forgotten.
+
+- **Stack:** Android, Kotlin, Jetpack Compose, Room, WorkManager, Material Design 3
+- **Key highlights:** One-tap share target ingestion, clean reading backlog, and scheduled reminder notifications
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.yaz)
+
+### Organic
+
+<img src="assets/organic_logo.png" alt="Organic logo" width="64">
+
+**Mindfulness, habit-building, and focus application** built to help users step back from digital noise, calm their minds, and take their focus back through strict breathing sessions and daily micro-lessons. Daily content is inspired by foundational books including *Atomic Habits* by James Clear, *Deep Work* by Cal Newport, *The Power of Habit* by Charles Duhigg, *Tiny Habits* by BJ Fogg, and *Peak Mind* by Amishi Jha, alongside research and real-life insights. These valuable ideas are distilled into simple, practical daily lessons that help users build better habits, improve focus, strengthen discipline, and grow personally, one day at a time.
+
+- **Stack:** Android, Kotlin, Jetpack Compose, Clean Architecture, Coroutines, Flow, Room, DataStore
+- **Key highlights:** Structured daily lessons, strict distraction-free breathing timer with leave warnings, milestone certificates, and 100% offline-first architecture
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.organic)
 
 ## Professional Experience
 

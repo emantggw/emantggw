@@ -41,7 +41,7 @@ const cvData = {
     { "name": "Amharic", "level": "Native" },
     { "name": "English", "level": "Proficient" }
   ],
-  "summary": "Senior full-stack engineer focused on architecting backend systems with NestJS, Firebase, Supabase and Redis. Designs modular APIs, data models, background job pipelines and real-time services for financial and commerce applications. Built Asayew's advertising platform and Josad's job aggregation backend, serving 15k+ Telegram members.",
+  "summary": "Senior full-stack engineer focused on architecting backend systems with NestJS, Firebase, Supabase and Redis. Designs modular APIs, data models, background job pipelines and real-time services for financial and commerce applications. Built Asayew's advertising platform and Josad's job aggregation backend, serving a 20k+ Telegram community.",
 
   "experience": [
     {
@@ -71,21 +71,11 @@ const cvData = {
 
   "projects": [
     {
-      "name": "Asayew | Telegram Advertising Marketplace",
-      "desc": "Architected a modular NestJS platform connecting advertisers and Telegram channel owners, with transactional wallet purchases, Redis caching and Bull jobs for automated publishing, pin scheduling and expiry. Built role-based Next.js dashboards in English and Amharic.",
-      "stack": "NestJS · Firebase / Firestore · Redis · Bull · Telegraf · Next.js",
+      "name": "HuluBeje Super App",
+      "desc": "Commerce super app with 10k+ downloads, backed by NestJS and Redis for ordering and real-time data.",
+      "stack": "Flutter · Firebase · NestJS · Redis · .NET Core",
       "links": [
-        { "label": "asayew.com", "url": "https://asayew.com" },
-        { "label": "Telegram Bot", "url": "https://t.me/asayew_bot" }
-      ]
-    },
-    {
-      "name": "Josad | AI-Powered Job Discovery & Recruitment",
-      "desc": "Architected a modular NestJS platform serving a 15k+ Telegram community, with independent job ingestion and Python classification services. Supports employer posting, application tracking and candidate shortlisting through Next.js portals and Telegram bots.",
-      "stack": "NestJS · Python · Firestore · Redis · Bull · Next.js",
-      "links": [
-        { "label": "josad.net", "url": "https://josad.net" },
-        { "label": "Telegram Community", "url": "https://t.me/josad_software" }
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en&gl=US" }
       ]
     },
     {
@@ -95,11 +85,21 @@ const cvData = {
       "links": []
     },
     {
-      "name": "Organic | Mindfulness & Daily Habits",
-      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
-      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
+      "name": "Josad | AI-Powered Job Discovery & Recruitment",
+      "desc": "Architected a modular NestJS platform serving a 20k+ Telegram community, with independent job ingestion and Python classification services. Supports employer posting, application tracking and candidate shortlisting through Next.js portals and Telegram bots.",
+      "stack": "NestJS · Python · Firestore · Redis · Bull · Next.js",
       "links": [
-        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
+        { "label": "josad.net", "url": "https://josad.net" },
+        { "label": "Telegram Community", "url": "https://t.me/josad_software" }
+      ]
+    },
+    {
+      "name": "Asayew | Telegram Advertising Marketplace",
+      "desc": "Architected a modular NestJS platform connecting advertisers and Telegram channel owners, with transactional wallet purchases, Redis caching and Bull jobs for automated publishing, pin scheduling and expiry. Built role-based Next.js dashboards in English and Amharic.",
+      "stack": "NestJS · Firebase / Firestore · Redis · Bull · Telegraf · Next.js",
+      "links": [
+        { "label": "asayew.com", "url": "https://asayew.com" },
+        { "label": "Telegram Bot", "url": "https://t.me/asayew_bot" }
       ]
     },
     {
@@ -111,11 +111,11 @@ const cvData = {
       ]
     },
     {
-      "name": "HuluBeje Super App",
-      "desc": "Commerce super app with 10k+ downloads, backed by NestJS and Redis for ordering and real-time data.",
-      "stack": "Flutter · Firebase · NestJS · Redis · .NET Core",
+      "name": "Organic | Mindfulness & Daily Habits",
+      "desc": "Focus and habit-building app with guided breathing, distraction shielding and daily lessons distilled from Atomic Habits and Deep Work.",
+      "stack": "Android · Kotlin · Jetpack Compose · Clean Architecture",
       "links": [
-        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en&gl=US" }
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.organic" }
       ]
     }
   ],
