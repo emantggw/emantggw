@@ -43,7 +43,7 @@ const cvData = {
     { "name": "Amharic", "level": "Native" },
     { "name": "English", "level": "Proficient" }
   ],
-  "summary": "Senior mobile developer and former mobile team lead building Android and Flutter applications across financial services, productivity, commerce and ERP. Experience spans digital wallets, lending, partner-bank integrations and reusable white-label architecture. Delivered HuluBeje, a super app with 50k+ downloads, alongside POS, delivery and TV applications.",
+  "summary": "Senior Mobile Application Developer specializing in Flutter and Android, with 4+ years of experience building scalable applications across fintech, e-commerce, and ERP. Experienced in digital wallets, lending solutions, POS hardware integration, and white-label architecture, with a proven track record of delivering production-ready products, including HuluBeje (50K+ downloads).",
 
   "experience": [
     {
