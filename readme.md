@@ -16,6 +16,24 @@ I build Android and Flutter applications and architect backend systems with Nest
 - **Web:** Flutter Web, Next.js (Intermediate)
 - **Engineering:** API design, data modeling, caching, automated testing, code review, team mentorship
 
+## Professional Experience
+
+### Kacha Digital Service S.C
+
+**Senior Mobile App Developer** · Jan 2026 - Present
+
+- Develop financing and partner-bank wallet applications with provider-specific onboarding, KYC, and payment flows.
+- Deliver white-label, co-branded, and insurance applications using a shared Flutter core.
+- Maintain Kacha's digital wallet and payment application.
+
+### Red-Cloud ICT Solutions
+
+**Mobile App Development Section Head** · Mar 2022 - Dec 2025
+
+- Led the mobile division, setting architecture standards, reviewing code, and mentoring developers.
+- Delivered HuluBeje, its companion delivery-driver application, and CNDroid Mobile POS.
+- Built NestJS services for delivery dispatch and real-time seat management, alongside Kitchen Display and Cinema TV applications.
+
 ## Professional Projects
 
 ### Kacha
@@ -31,7 +49,7 @@ I build Android and Flutter applications and architect backend systems with Nest
 
 <img src="assets/hulubeje_logo.png" alt="HuluBeje logo" width="64">
 
-**Commerce super app with 10k+ downloads**, combining cinema ticket booking, hotel reservations, restaurant ordering, payments, and chat. Supporting NestJS services handle order dispatch and real-time seat management.
+**Commerce super app with 50k+ downloads**, combining cinema ticket booking, hotel reservations, restaurant ordering, payments, and chat. Supporting NestJS services handle order dispatch and real-time seat management.
 
 - **Stack:** Flutter, .NET Core, NestJS, Firebase, Redis, Docker, Nginx
 - **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en)
@@ -106,24 +124,6 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 - **Stack:** Android, Kotlin, Jetpack Compose, Clean Architecture, Coroutines, Flow, Room, DataStore
 - **Key highlights:** Structured daily lessons, strict distraction-free breathing timer with leave warnings, milestone certificates, and 100% offline-first architecture
 - **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.organic)
-
-## Professional Experience
-
-### Kacha Digital Service S.C
-
-**Senior Mobile App Developer** · Jan 2026 - Present
-
-- Develop financing and partner-bank wallet applications with provider-specific onboarding, KYC, and payment flows.
-- Deliver white-label, co-branded, and insurance applications using a shared Flutter core.
-- Maintain Kacha's digital wallet and payment application.
-
-### Red-Cloud ICT Solutions
-
-**Mobile App Development Section Head** · Mar 2022 - Dec 2025
-
-- Led the mobile division, setting architecture standards, reviewing code, and mentoring developers.
-- Delivered HuluBeje, its companion delivery-driver application, and CNDroid Mobile POS.
-- Built NestJS services for delivery dispatch and real-time seat management, alongside Kitchen Display and Cinema TV applications.
 
 ## Open-Source Flutter Packages
 

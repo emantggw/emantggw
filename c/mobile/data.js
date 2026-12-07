@@ -43,7 +43,7 @@ const cvData = {
     { "name": "Amharic", "level": "Native" },
     { "name": "English", "level": "Proficient" }
   ],
-  "summary": "Senior mobile developer and former mobile team lead building Android and Flutter applications across financial services, productivity, commerce and ERP. Experience spans digital wallets, lending, partner-bank integrations and reusable white-label architecture. Delivered HuluBeje, a super app with 10k+ downloads, alongside POS, delivery and TV applications.",
+  "summary": "Senior mobile developer and former mobile team lead building Android and Flutter applications across financial services, productivity, commerce and ERP. Experience spans digital wallets, lending, partner-bank integrations and reusable white-label architecture. Delivered HuluBeje, a super app with 50k+ downloads, alongside POS, delivery and TV applications.",
 
   "experience": [
     {
@@ -67,7 +67,7 @@ const cvData = {
       "bullets": [
         "Led the mobile division, establishing architecture standards, reviewing code and mentoring developers.",
         "Built CNDroid Mobile POS with ERP integration and receipt printing, plus Kitchen Display and Cinema TV applications.",
-        "Delivered HuluBeje (10k+ downloads) and its companion driver app, connecting customer ordering with last-mile delivery."
+        "Delivered HuluBeje (50k+ downloads) and its companion driver app, connecting customer ordering with last-mile delivery."
       ]
     }
   ],
@@ -83,7 +83,7 @@ const cvData = {
     },
     {
       "name": "HuluBeje Super App",
-      "desc": "Commerce platform with 10k+ downloads, combining ordering, payments, seat booking and a companion delivery-driver app.",
+      "desc": "Commerce platform with 50k+ downloads, combining ordering, payments, seat booking and a companion delivery-driver app.",
       "stack": "Flutter · Firebase · NestJS · Redis · .NET Core",
       "links": [
         { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en&gl=US" },

@@ -72,7 +72,7 @@ const cvData = {
   "projects": [
     {
       "name": "HuluBeje Super App",
-      "desc": "Commerce super app with 10k+ downloads, backed by NestJS and Redis for ordering and real-time data.",
+      "desc": "Commerce super app with 50k+ downloads, backed by NestJS and Redis for ordering and real-time data.",
       "stack": "Flutter · Firebase · NestJS · Redis · .NET Core",
       "links": [
         { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en&gl=US" }
