@@ -2,17 +2,18 @@
 
 # Hi, I'm Amanuel Tito
 
-**Mobile Developer & Full-Stack Engineer** · Addis Ababa, Ethiopia
+**Mobile Developer & Full-Stack Engineer**, Addis Ababa, Ethiopia
 
 I build Android and Flutter applications and architect backend systems with NestJS, Firebase, Supabase, and Redis. My work spans digital wallets, financing, commerce, ERP integrations, and Telegram platforms, with a focus on modular APIs, reliable background jobs, and maintainable architecture.
 
-[LinkedIn](https://linkedin.com/in/emantggw) · [Telegram](https://t.me/emantggw) · [Email](mailto:emantweb@gmail.com) · [Medium](https://medium.com/@emantggw) · [Dev.to](https://dev.to/emantggw) · [X](https://x.com/emantggw) · [LeetCode](https://leetcode.com/u/emantggw/)
+[LinkedIn](https://linkedin.com/in/emantggw), [Telegram](https://t.me/emantggw), [Email](mailto:emantweb@gmail.com), [Medium](https://medium.com/@emantggw), [Dev.to](https://dev.to/emantggw), [X](https://x.com/emantggw), [LeetCode](https://leetcode.com/u/emantggw/)
 
 ## Technical Skills
 
-- **Backend:** NestJS, Node.js, TypeScript, Python, REST APIs, Telegram Bot API, Telegraf
-- **Data & infrastructure:** Firebase / Firestore, Supabase, PostgreSQL, Redis, Bull / BullMQ, Docker, Nginx, CI/CD
-- **Mobile:** Android (Kotlin, Jetpack Compose), Flutter, Dart, Riverpod, BLoC, Stacked, MVVM, Clean Architecture
+- **Backend:** Go, NestJS, Node.js, TypeScript, Python, REST APIs, Telegram Bot API, Telegraf
+- **Data & infrastructure:** PostgreSQL, pgvector, Redis, Firebase / Firestore, Supabase, Bull / BullMQ, Asynq, Docker, Nginx, CI/CD
+- **AI & ML:** ONNX Runtime (multilingual-e5-small), semantic search, clustering, extractive summarization, scikit-learn, SVM
+- **Mobile:** Android (Kotlin, Jetpack Compose), Flutter, Dart, Riverpod, BLoC, Stacked, MVVM, Clean Architecture, Firebase App Check
 - **Web:** Flutter Web, Next.js (Intermediate)
 - **Engineering:** API design, data modeling, caching, automated testing, code review, team mentorship
 
@@ -20,7 +21,7 @@ I build Android and Flutter applications and architect backend systems with Nest
 
 ### Kacha Digital Service S.C
 
-**Senior Mobile App Developer** · Jan 2026 - Present
+**Senior Mobile App Developer** (Jan 2026 - Present)
 
 - Develop financing and partner-bank wallet applications with provider-specific onboarding, KYC, and payment flows.
 - Deliver white-label, co-branded, and insurance applications using a shared Flutter core.
@@ -28,22 +29,13 @@ I build Android and Flutter applications and architect backend systems with Nest
 
 ### Red-Cloud ICT Solutions
 
-**Mobile App Development Section Head** · Mar 2022 - Dec 2025
+**Mobile App Development Section Head** (Mar 2022 - Jan 2026)
 
 - Led the mobile division, setting architecture standards, reviewing code, and mentoring developers.
 - Delivered HuluBeje, its companion delivery-driver application, and CNDroid Mobile POS.
 - Built NestJS services for delivery dispatch and real-time seat management, alongside Kitchen Display and Cinema TV applications.
 
 ## Professional Projects
-
-### Kacha
-
-<img src="assets/company_kacha.png" alt="Kacha Digital Financial Services logo" width="64">
-
-**Digital wallet and payment application** serving thousands of users. My work includes mobile integrations for partner-bank wallets, onboarding, KYC, payments, and shared white-label Flutter applications.
-
-- **Stack:** Flutter, Firebase, financial-provider APIs
-- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.kachadfs.customer)
 
 ### HuluBeje
 
@@ -54,6 +46,42 @@ I build Android and Flutter applications and architect backend systems with Nest
 - **Stack:** Flutter, .NET Core, NestJS, Firebase, Redis, Docker, Nginx
 - **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.cnetsoftwares.cnetpay_client&hl=en)
 
+### Kacha
+
+<img src="assets/company_kacha.png" alt="Kacha Digital Financial Services logo" width="64">
+
+**Digital wallet and payment application** serving thousands of users. My work includes mobile integrations for partner-bank wallets, onboarding, KYC, payments, and shared white-label Flutter applications.
+
+- **Stack:** Flutter, Firebase, financial-provider APIs
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.kachadfs.customer)
+
+### Berhan Derash (Loan App)
+
+<img src="assets/berhan_derash_logo.png" alt="Berhan Derash logo" width="64">
+
+**Mobile financing application** supporting cash loans, salary advances, and school loans.
+
+- **Stack:** Flutter, financial-provider APIs, loan application flows
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing)
+
+### Hibir Digital (Hibret Bank Financing App)
+
+<img src="assets/hibir_digital_logo.png" alt="Hibir Digital logo" width="64">
+
+**Mobile financing application for Hibret Bank** built on a shared white-label Flutter core, supporting bank-branded onboarding, KYC, and digital financing workflows.
+
+- **Stack:** Flutter, financial-provider APIs, white-label financing flows
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.hibret.hibirdigital)
+
+### HuluBeje Delivery Driver
+
+<img src="assets/hulubeje_delivery_logo.png" alt="HuluBeje Delivery Driver logo" width="64">
+
+**Companion delivery-driver application** for HuluBeje, supporting order management, dispatch coordination, and real-time delivery status updates.
+
+- **Stack:** Flutter, NestJS, Supabase
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.redcloud.hulubeje_delivery_driver)
+
 ### CNDroid Mobile POS
 
 <img src="assets/cndroid.png" alt="CNDroid Mobile POS logo" width="64">
@@ -62,24 +90,15 @@ I build Android and Flutter applications and architect backend systems with Nest
 
 - **Stack:** Flutter, Android (Java), ERP integration
 
-### Berhan Derash (Loan App)
-
-<img src="assets/berhan_derash_logo.png" alt="Berhan Derash logo" width="64">
-
-**Mobile financing application** supporting cash loans, salary advances, and school loans.
-
-- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.berhan.berhanfinancing)
-
 ### More Applications
 
-- **[HuluBeje Delivery Driver](https://play.google.com/store/apps/details?id=com.redcloud.hulubeje_delivery_driver):** Order management and real-time delivery updates, built with Flutter, NestJS, and Supabase.
 - **IFB Financing:** Interest-free financing application with multi-bank finance requests, an integrated wallet, and KYC flows.
 - **Cinema Display:** Flutter TV application displaying seat layouts, posters, trailers, and upcoming releases in portrait or landscape.
 - **Kitchen Display:** Flutter TV application for receiving kitchen orders and tracking their completion.
 - **[Flintstone Invest](https://play.google.com/store/apps/details?id=com.flintstone.invest&hl=en):** Investment management application with 10k+ downloads.
 - **Nexy Parent:** Mobile application helping parents follow students' progress.
 
-## Featured Projects
+## Personal Projects
 
 ### Josad
 
@@ -93,7 +112,18 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 - **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
 - **ML & ingestion:** Python, Flask, scikit-learn, MiniLM, SVM, Telegram retrieval API
 - **Clients:** Next.js, React, Flutter, Telegram bots and Mini Apps
-- **Explore:** [Website](https://josad.net) · [Telegram community](https://t.me/josad_software)
+- **Explore:** [Website](https://josad.net), [Telegram community](https://t.me/josad_software)
+
+### Gazeta
+
+<img src="assets/gazeta_logo.png" alt="Gazeta logo" width="64">
+
+**A personalized multilingual news and feed reader** that turns noisy RSS feeds, Telegram channels, and websites into one calm vertical feed. Duplicate coverage is grouped into a single story, concise summaries help you scan faster, and the feed learns from your reading interactions over time to surface what matters most. Supports guest-first onboarding, bookmark reminders, and timely push alerts.
+
+- **Backend:** Go, PostgreSQL 17, pgvector (weekly partitioned HNSW), Redis, Asynq, Docker
+- **Intelligence:** In-process ONNX Runtime (`multilingual-e5-small` INT8) for semantic clustering, adaptive ranking, and extractive summaries (runs on an 8GB VPS with no GPU)
+- **Mobile & security:** Flutter, Firebase App Check (Play Integrity / DeviceCheck), FCM push notifications
+- **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.gazeta)
 
 ### Asayew
 
@@ -103,7 +133,7 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 
 - **Backend:** NestJS, TypeScript, Firebase / Firestore, Redis, Bull, Telegraf
 - **Frontend:** Next.js, React, Tailwind CSS, shadcn/ui, next-intl
-- **Explore:** [Website](https://asayew.com) · [Telegram bot](https://t.me/asayew_bot)
+- **Explore:** [Website](https://asayew.com), [Telegram bot](https://t.me/asayew_bot)
 
 ### Yaz
 

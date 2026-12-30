@@ -55,15 +55,15 @@ Every variant defines `const cvData = { ... }` and its `index.html` renders it v
 {
   name: "Amanuel Tito",
   role: "Senior Mobile App Developer",
-  contact: [ { label, text, link }, ... ],   // 5 items, link may be null
-  skills: [ { group, items: [...] }, ... ],  // sidebar skill groups
-  packages: [ { name, link }, ... ],         // Flutter pub.dev packages
-  education: { degree, school, meta },       // meta may contain HTML
-  certifications: [ { name, date }, ... ],   // e.g. date "Sep 2026"
+  contact: [ { label, text, link }, ... ],   // up to 7 items rendered in 2 centered rows (4 + 3)
+  skills: [ { group, items: [...] }, ... ],  // 2-column label/comma-list table
+  packages: [ { name, link }, ... ],         // Flutter pub.dev packages (inline comma list)
+  education: { degree, school, dates, location, meta }, // meta may contain HTML
+  certifications: [ { name, issuer, date }, ... ],      // e.g. issuer "Google", date "Dec 2026"
   languages: [ { name, level }, ... ],
   summary: "one-paragraph pitch",
   experience: [ { title, company, companyLink, dates, location, bullets: [..] } ],
-  projects: [ { name, desc, stack, links: [ {label, url} ] } ],
+  projectGroups: [ { title, items: [ { name, desc, stack, links: [ {label, url} ] } ] } ], // or flat projects: [...]
   moreWork: { text, linkText, link }         // footer "More work on github.com/emantggw"
 }
 ```
@@ -72,7 +72,7 @@ Notes and subtle rules:
 - `education.meta` is **deliberately not HTML-escaped** by the template so that
   `<b>CGPA 3.86 / 4.00</b>` renders bold. Do not escape it.
 - `experience[].bullets[]` items are injected as-is, so they may contain `<b>...</b>`.
-- `contact` must have exactly 5 items to fill the header grid: Phone, Email, LinkedIn, GitHub, Location.
+- `contact` supports up to 7 items, auto-wrapped into 2 centered rows (4 + 3) with CSS hairline dividers.
 - `certifications[].date` is optional in the model but always provide one (missing dates render blank).
 - Dates use `Mon YYYY - Present` (plain hyphen, never en/em dash).
 - Keep text concise: both CVs must fit **one A4 page**.
@@ -97,16 +97,11 @@ Same for fullstack. Every variant is self-contained: `index.html` loads the vari
 
 ## 5. Design rules (do not break these)
 
-- **One page A4** (210 x 297 mm). The two-column `.body` flex container is NOT split
-  across pages by Chromium's print engine: if the content slightly exceeds one page,
-  the whole body jumps to page 2 (page 1 shows only the header). Treat 297 mm as a hard cap.
+- **One page A4** (210 x 297 mm). Treat 297 mm as a hard cap so every CV prints cleanly on a single page with balanced bottom whitespace.
 - **Inter typeface only** (weights 400/500/600/700). Verify with `pdffonts` that no
-  fallback font (e.g. NimbusSans) appears.
-- **Layout**: header (name/role left, 5-cell contact grid right at 77 mm, `1.05fr 0.95fr`),
-  then sidebar (Skills, Published Packages, Education, Certifications, Languages) and main
-  (Summary, Experience, Selected Projects).
-- **No em dashes** anywhere (per `config.md`), including commits and this file. Use commas,
-  periods, or plain hyphens. En dashes and em dashes are forbidden in user-visible text.
+  fallback font (e.g. NimbusSans or LiberationSans) appears.
+- **Layout**: classic single-column executive layout matching the former `Amanuel-Tito-CV.pdf` reference: centered header (name, role, 2-row hairline-separated contact links), then `Summary`, `Experience`, `Education`, `Skills` (2-column comma-separated grid), `Projects` (title left, clean links right), `Published Packages` (inline comma list), and side-by-side `Certifications` / `Languages`.
+- **No decorative middle dots, pipes, or em/en dashes** anywhere (per `config.md`), including commits and this file. Use commas, periods, or plain hyphens. En dashes and em dashes are forbidden in user-visible text.
 - **Accent-based theming**: each variant's `style.css` only overrides `:root` color variables
   and spacing, so all CVs share one visual system.
 
@@ -141,7 +136,7 @@ Watch sidebar height: it typically drives page fit.
 Append to `projects` in `data.js`:
 ```js
 { "name": "Project Name", "desc": "One or two concise sentences.",
-  "stack": "Flutter · NestJS", "links": [ { "label": "Link", "url": "https://..." } ] }
+  "stack": "Flutter, NestJS", "links": [ { "label": "Link", "url": "https://..." } ] }
 ```
 Keep `desc` short; long descriptions push the page over the limit.
 
