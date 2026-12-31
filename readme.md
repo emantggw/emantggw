@@ -4,18 +4,22 @@
 
 **Mobile Developer & Full-Stack Engineer**, Addis Ababa, Ethiopia
 
-I build Android and Flutter applications and architect backend systems with NestJS, Firebase, Supabase, and Redis. My work spans digital wallets, financing, commerce, ERP integrations, and Telegram platforms, with a focus on modular APIs, reliable background jobs, and maintainable architecture.
+I focus on solving real problems, shaping product ideas, and making clear architecture decisions rather than tying myself to a single framework. My deepest hands-on roots are in **Flutter**, **native platform and hardware integration**, and **third-party API integration** across fintech, commerce, and ERP systems. Today, I pair that foundation with **AI-assisted development** to build and ship reliably across **backend, web, and DevOps**, choosing whatever language or stack fits the problem best.
 
 [LinkedIn](https://linkedin.com/in/emantggw), [Telegram](https://t.me/emantggw), [Email](mailto:emantweb@gmail.com), [Medium](https://medium.com/@emantggw), [Dev.to](https://dev.to/emantggw), [X](https://x.com/emantggw), [LeetCode](https://leetcode.com/u/emantggw/)
 
+## How I Work
+
+- **Problem first:** Define what actually needs to be solved, weigh trade-offs, and decide the simplest architecture before writing code.
+- **Deep integration core:** Hands-on expertise in Flutter, white-label mobile architecture, native/hardware communication (POS printers, TV displays, ERP bridges), and third-party APIs (banks, KYC, payments, Telegram).
+- **Tool-agnostic delivery:** Use AI-assisted workflows to move fast across backend services, web dashboards, and DevOps, focusing human attention on design, correctness, edge cases, and code review.
+
 ## Technical Skills
 
-- **Backend:** Go, NestJS, Node.js, TypeScript, Python, REST APIs, Telegram Bot API, Telegraf
-- **Data & infrastructure:** PostgreSQL, pgvector, Redis, Firebase / Firestore, Supabase, Bull / BullMQ, Asynq, Docker, Nginx, CI/CD
-- **AI & ML:** ONNX Runtime (multilingual-e5-small), semantic search, clustering, extractive summarization, scikit-learn, SVM
-- **Mobile:** Android (Kotlin, Jetpack Compose), Flutter, Dart, Riverpod, BLoC, Stacked, MVVM, Clean Architecture, Firebase App Check
-- **Web:** Flutter Web, Next.js (Intermediate)
-- **Engineering:** API design, data modeling, caching, automated testing, code review, team mentorship
+- **Core strengths:** Flutter, Dart, Android (Kotlin, Java, Jetpack Compose), native platform channels & hardware integration (POS, printers, TV displays), white-label apps, third-party API integration (banks, KYC, payments, ERP, Telegram)
+- **Backend & data (tool-agnostic):** Go, Node.js, NestJS, TypeScript, Python, REST APIs, PostgreSQL, Redis, Firebase / Firestore, Supabase, background jobs
+- **Web & DevOps (AI-assisted delivery):** Next.js (Intermediate), Flutter Web, Docker, Nginx, Linux VPS, CI/CD, monitoring, automated testing
+- **AI-assisted engineering:** Spec-driven development, custom AI workflows, architecture & code review, product scoping, mentorship
 
 ## Professional Experience
 
@@ -120,9 +124,8 @@ Architected a modular NestJS backend with Firebase / Firestore, Redis caching, a
 
 **A personalized multilingual news and feed reader** that turns noisy RSS feeds, Telegram channels, and websites into one calm vertical feed. Duplicate coverage is grouped into a single story, concise summaries help you scan faster, and the feed learns from your reading interactions over time to surface what matters most. Supports guest-first onboarding, bookmark reminders, and timely push alerts.
 
-- **Backend:** Go, PostgreSQL 17, pgvector (weekly partitioned HNSW), Redis, Asynq, Docker
-- **Intelligence:** In-process ONNX Runtime (`multilingual-e5-small` INT8) for semantic clustering, adaptive ranking, and extractive summaries (runs on an 8GB VPS with no GPU)
-- **Mobile & security:** Flutter, Firebase App Check (Play Integrity / DeviceCheck), FCM push notifications
+- **Platform:** Self-hosted backend API, relational & vector-backed data layer, background processing, and automated content intelligence
+- **Mobile:** Flutter client with guest-first onboarding, push notifications, and app-level abuse protection
 - **Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.terara.gazeta)
 
 ### Asayew

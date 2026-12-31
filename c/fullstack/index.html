@@ -8,9 +8,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="tpl-classic">
 
-  <main class="page" id="page-root"></main>
+  <div class="sheet" id="page-root"></div>
 
   <script src="data.js"></script>
   <script>
@@ -23,12 +23,12 @@
 
     function renderContactRow(items) {
       if (!items || !items.length) return '';
-      return `<div class="ct-row">${items.map(c => {
+      return `<ul class="contact">${items.map(c => {
         const val = c.link
           ? `<a href="${esc(c.link)}">${esc(c.text)}</a>`
-          : `<span>${esc(c.text)}</span>`;
-        return `<span class="ct-item">${val}</span>`;
-      }).join('')}</div>`;
+          : esc(c.text);
+        return `<li>${val}</li>`;
+      }).join('')}</ul>`;
     }
 
     function renderContact(items) {
@@ -43,79 +43,79 @@
         const companyHtml = j.companyLink
           ? `<a href="${esc(j.companyLink)}">${esc(j.company)}</a>`
           : esc(j.company);
-        const locationHtml = j.location ? `<span class="job-location">${esc(j.location)}</span>` : '';
+        const locationHtml = j.location ? `<span>${esc(j.location)}</span>` : '<span></span>';
         const bulletsHtml = (j.bullets || []).map(b => `<li>${b}</li>`).join('');
         return `
-        <div class="job">
-          <div class="row-between">
-            <div class="job-title">${esc(j.title)}</div>
-            <div class="job-dates">${esc(j.dates)}</div>
+        <article class="entry">
+          <div class="row">
+            <h3>${esc(j.title)}</h3>
+            <span class="when">${esc(j.dates)}</span>
           </div>
-          <div class="row-between job-sub">
-            <div class="job-company">${companyHtml}</div>
+          <div class="row sub">
+            <span>${companyHtml}</span>
             ${locationHtml}
           </div>
           <ul class="bullets">${bulletsHtml}</ul>
-        </div>`;
+        </article>`;
       }).join('');
     }
 
     function renderEducation(edu) {
-      const datesHtml = edu.dates ? `<div class="edu-dates">${esc(edu.dates)}</div>` : '';
-      const locHtml = edu.location ? `<div class="edu-location">${esc(edu.location)}</div>` : '';
+      const datesHtml = edu.dates ? `<span class="when">${esc(edu.dates)}</span>` : '';
+      const locHtml = edu.location ? `<span>${esc(edu.location)}</span>` : '<span></span>';
       return `
-      <div class="edu">
-        <div class="row-between">
-          <div class="edu-degree">${esc(edu.degree)}</div>
+      <article class="entry">
+        <div class="row">
+          <h3>${esc(edu.degree)}</h3>
           ${datesHtml}
         </div>
-        <div class="row-between edu-sub">
-          <div class="edu-school">${esc(edu.school)}</div>
+        <div class="row sub">
+          <span>${esc(edu.school)}</span>
           ${locHtml}
         </div>
-        <div class="edu-meta">${edu.meta}</div>
-      </div>`;
+        <p class="para">${edu.meta}</p>
+      </article>`;
     }
 
     function renderSkills(groups) {
-      return `<div class="skills-grid">${groups.map(g => `
-        <div class="skill-label">${esc(g.group)}</div>
-        <div class="skill-items">${g.items.map(esc).join(', ')}</div>`).join('')}
-      </div>`;
+      return groups.map(g => `
+        <p class="skill"><strong>${esc(g.group)}</strong><span>${g.items.map(esc).join(', ')}</span></p>
+      `).join('');
     }
 
     function renderProjectItems(projects) {
       return (projects || []).map(p => {
         const linksHtml = (p.links && p.links.length)
-          ? `<div class="proj-links">${p.links.map(l => `<a href="${esc(l.url)}">${esc(l.label)}</a>`).join(', ')}</div>`
+          ? `<span class="when proj-links">${p.links.map(l => `<a href="${esc(l.url)}">${esc(l.label)}</a>`).join(', ')}</span>`
           : '';
-        const stackHtml = p.stack ? `<span class="proj-stack">${esc(p.stack)}</span>` : '';
+        const stackHtml = p.stack ? `<p class="tech">${esc(p.stack)}</p>` : '';
         return `
-        <div class="proj">
-          <div class="row-between proj-head">
-            <div class="proj-title-line"><span class="proj-name">${esc(p.name)}</span>${stackHtml}</div>
+        <article class="entry">
+          <div class="row">
+            <h3>${esc(p.name)}</h3>
             ${linksHtml}
           </div>
-          <div class="proj-desc">${esc(p.desc)}</div>
-        </div>`;
+          <p class="para">${esc(p.desc)}</p>
+          ${stackHtml}
+        </article>`;
       }).join('');
     }
 
     function renderProjectSections() {
       const moreHtml = data.moreWork
-        ? `<div class="more-work">${esc(data.moreWork.text)} <a href="${esc(data.moreWork.link)}">${esc(data.moreWork.linkText)}</a></div>`
+        ? `<p class="more-work">${esc(data.moreWork.text)} <a href="${esc(data.moreWork.link)}">${esc(data.moreWork.linkText)}</a></p>`
         : '';
       if (data.projectGroups && data.projectGroups.length) {
         return data.projectGroups.map((g, idx) => `
-        <section class="section">
-          <h2 class="section-title">${esc(g.title)}</h2>
+        <section class="${idx === 1 ? 'page-group' : ''}">
+          <h2>${esc(g.title)}</h2>
           ${renderProjectItems(g.items)}
           ${idx === data.projectGroups.length - 1 ? moreHtml : ''}
         </section>`).join('');
       }
       return `
-      <section class="section">
-        <h2 class="section-title">Projects</h2>
+      <section>
+        <h2>Projects</h2>
         ${renderProjectItems(data.projects)}
         ${moreHtml}
       </section>`;
@@ -123,7 +123,7 @@
 
     function renderPackages(packages) {
       if (!packages || !packages.length) return '';
-      return `<div class="pkg-line">${packages.map(p => `<a href="${esc(p.link)}">${esc(p.name)}</a>`).join(', ')}</div>`;
+      return `<p class="para pkg-line">${packages.map(p => `<a href="${esc(p.link)}">${esc(p.name)}</a>`).join(', ')}</p>`;
     }
 
     function renderCerts(certs) {
@@ -131,57 +131,57 @@
         const metaParts = [];
         if (c.issuer) metaParts.push(esc(c.issuer));
         if (c.date) metaParts.push(esc(c.date));
-        const metaHtml = metaParts.length ? ` <span class="cert-meta">${metaParts.join(', ')}</span>` : '';
-        return `<div class="cert-item"><span class="cert-name">${esc(c.name)}</span>${metaHtml}</div>`;
+        const metaHtml = metaParts.length ? ` <span class="muted">${metaParts.join(', ')}</span>` : '';
+        return `<p class="line"><strong>${esc(c.name)}</strong>${metaHtml}</p>`;
       }).join('');
     }
 
     function renderLanguages(langs) {
-      return langs.map(l => `<div class="lang-item"><span class="lang-name">${esc(l.name)}</span> <span class="lang-level">${esc(l.level)}</span></div>`).join('');
+      return langs.map(l => `<p class="line"><strong>${esc(l.name)}</strong> <span class="muted">${esc(l.level)}</span></p>`).join('');
     }
 
     const html = `
-    <header class="cv-header">
-      <h1 class="h-name">${esc(data.name)}</h1>
-      <div class="h-role">${esc(data.role)}</div>
-      <div class="h-contact">${renderContact(data.contact)}</div>
+    <header class="head">
+      <h1>${esc(data.name)}</h1>
+      <p class="title">${esc(data.role)}</p>
+      <div class="contact-wrap">${renderContact(data.contact)}</div>
     </header>
 
-    <section class="section">
-      <h2 class="section-title">Summary</h2>
-      <p class="summary-text">${esc(data.summary)}</p>
+    <section>
+      <h2>Summary</h2>
+      <p class="para">${esc(data.summary)}</p>
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Experience</h2>
+    <section>
+      <h2>Experience</h2>
       ${renderExperience(data.experience)}
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Education</h2>
+    <section>
+      <h2>Education</h2>
       ${renderEducation(data.education)}
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Skills</h2>
+    <section>
+      <h2>Skills</h2>
       ${renderSkills(data.skills)}
     </section>
 
     ${renderProjectSections()}
 
     ${data.packages && data.packages.length ? `
-    <section class="section">
-      <h2 class="section-title">Published Packages</h2>
+    <section>
+      <h2>Published Packages</h2>
       ${renderPackages(data.packages)}
     </section>` : ''}
 
-    <div class="bottom-grid">
-      <section class="section">
-        <h2 class="section-title">Certifications</h2>
+    <div class="pair">
+      <section>
+        <h2>Certifications</h2>
         ${renderCerts(data.certifications)}
       </section>
-      <section class="section">
-        <h2 class="section-title">Languages</h2>
+      <section>
+        <h2>Languages</h2>
         ${renderLanguages(data.languages)}
       </section>
     </div>

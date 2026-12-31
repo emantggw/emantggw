@@ -97,10 +97,9 @@ Same for fullstack. Every variant is self-contained: `index.html` loads the vari
 
 ## 5. Design rules (do not break these)
 
-- **One page A4** (210 x 297 mm). Treat 297 mm as a hard cap so every CV prints cleanly on a single page with balanced bottom whitespace.
-- **Inter typeface only** (weights 400/500/600/700). Verify with `pdffonts` that no
-  fallback font (e.g. NimbusSans or LiberationSans) appears.
-- **Layout**: classic single-column executive layout matching the former `Amanuel-Tito-CV.pdf` reference: centered header (name, role, 2-row hairline-separated contact links), then `Summary`, `Experience`, `Education`, `Skills` (2-column comma-separated grid), `Projects` (title left, clean links right), `Published Packages` (inline comma list), and side-by-side `Certifications` / `Languages`.
+- **One or two balanced A4 pages** (210 x 297 mm) with generous `@page` margins (`12mm 16mm`) so content stays airy and easy to read. As experience grows, pages flow naturally without clipping (`break-inside: avoid` on entries).
+- **Source Serif 4 typeface** (normal + italic variable `.woff2` files copied locally to `fonts/`). Verify with `pdffonts` that only `SourceSerif4-*` rows appear (no fallback font).
+- **Layout**: Classic single-column serif layout modeled after `j/backend/src/cv/templates/classic/`: centered header (name, italic role, 2-row hairline-separated contact links), then `Summary`, `Experience`, `Education`, `Skills` (2-column comma-separated grid), `Professional Projects`, `Personal Projects` (3-line cards with italic tech stack), `Published Packages`, and side-by-side `Certifications` / `Languages`.
 - **No decorative middle dots, pipes, or em/en dashes** anywhere (per `config.md`), including commits and this file. Use commas, periods, or plain hyphens. En dashes and em dashes are forbidden in user-visible text.
 - **Accent-based theming**: each variant's `style.css` only overrides `:root` color variables
   and spacing, so all CVs share one visual system.

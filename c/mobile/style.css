@@ -1,10 +1,10 @@
-/* Mobile CV accent theme. Layout lives in base.css. */
+/* Mobile CV accent theme (Classic serif layout lives in base.css). */
 :root {
-  --ink: #12222b;
-  --ink-soft: #24333c;
-  --ink-muted: #5a6772;
   --accent: #0e5f55;
-  --rule: #c9d6d4;
-  --rule-strong: #12222b;
-  --divider: #b4c0be;
+  --accent-text: #0b4f47;
+  --ink: #162228;
+  --text: #25333a;
+  --sub: #35454d;
+  --muted: #546269;
+  --rule: #c5d1cf;
 }

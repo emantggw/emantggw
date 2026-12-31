@@ -12,7 +12,7 @@ const cvData = {
     { "label": "Medium", "text": "medium.com/@emantggw", "link": "https://medium.com/@emantggw" }
   ],
 
-  "summary": "Senior full-stack engineer architecting backend systems with Go, NestJS, PostgreSQL/pgvector, Firebase, Supabase, and Redis. Designs modular APIs, semantic search pipelines, background jobs, and real-time services for fintech, commerce, and media products. Built Josad (20k+ Telegram community), Gazeta, and Asayew.",
+  "summary": "Problem-first full-stack engineer focused on product decisions and end-to-end delivery with whichever tool fits best. Brings deep roots in Flutter, native hardware integration, and third-party APIs, using AI-assisted workflows across backend, web, and DevOps. Built Josad (20k+), Gazeta, and Asayew.",
 
   "experience": [
     {
@@ -22,7 +22,7 @@ const cvData = {
       "dates": "Jan 2026 - Present",
       "location": "Addis Ababa",
       "bullets": [
-        "Develop IFB financing and partner-bank wallet applications, integrating mobile clients with financial-provider APIs.",
+        "Build IFB financing and partner-bank wallet apps, owning third-party financial-provider, KYC, and payment API integrations.",
         "Maintain Kacha's digital wallet and payment platform serving thousands of users."
       ]
     },
@@ -33,9 +33,9 @@ const cvData = {
       "dates": "Mar 2022 - Jan 2026",
       "location": "Addis Ababa",
       "bullets": [
-        "Designed NestJS APIs for HuluBeje, covering order processing, real-time seat management, and delivery dispatch.",
-        "Led the mobile division, setting architecture standards, reviewing code, and mentoring developers.",
-        "Built CNDroid Mobile POS with ERP integration and receipt printing for merchants."
+        "Designed NestJS APIs for HuluBeje covering order processing, real-time seat management, and delivery dispatch.",
+        "Led the mobile division, steering architecture decisions, reviewing code, and mentoring developers.",
+        "Built CNDroid Mobile POS with native hardware receipt printing and embedded ERP integration for merchants."
       ]
     }
   ],
@@ -49,11 +49,11 @@ const cvData = {
   },
 
   "skills": [
-    { "group": "Backend Architecture", "items": ["Go", "NestJS", "Node.js", "TypeScript", "Clean Architecture", "REST APIs", "JWT / OAuth", "WebSockets"] },
-    { "group": "Data Platforms", "items": ["PostgreSQL", "pgvector", "Redis", "Firebase / Firestore", "Supabase", "Data Modeling", "Caching"] },
-    { "group": "Infrastructure & Ops", "items": ["Asynq", "Bull / BullMQ", "Docker", "Ubuntu VPS", "Grafana", "CI/CD", "Automated Testing", "Code Review"] },
-    { "group": "AI, ML & Automation", "items": ["Python", "Flask", "ONNX Runtime (E5)", "SVM / BERT", "Telegraf", "Telegram Bot API", "MTProto"] },
-    { "group": "Web, Mobile & Security", "items": ["Flutter", "Dart", "Android (Kotlin, Compose, Java)", "Next.js", "Firebase App Check", "Spec-driven development"] }
+    { "group": "Core Expertise", "items": ["Flutter", "Native & Hardware Integration", "Third-Party APIs (Banks, KYC, Payments, ERP)"] },
+    { "group": "Backend (Flexible)", "items": ["Go", "NestJS", "Node.js", "TypeScript", "Python", "REST APIs", "Auth", "WebSockets", "Telegram Bots"] },
+    { "group": "Data & Infrastructure", "items": ["PostgreSQL", "Redis", "Firebase / Firestore", "Supabase", "Queues", "Docker", "Linux VPS", "CI/CD"] },
+    { "group": "Web & Mobile Clients", "items": ["Flutter", "Dart", "Android (Kotlin, Java, Compose)", "Next.js (Intermediate)", "White-Label Apps"] },
+    { "group": "AI-Assisted & Delivery", "items": ["Problem Solving", "System Decisions", "Spec-Driven Dev", "AI Workflows", "Testing", "Code Review"] }
   ],
 
   "projectGroups": [
@@ -123,7 +123,7 @@ const cvData = {
         {
           "name": "Gazeta - Smart Feed Reader",
           "desc": "Multilingual feed app that aggregates multiple sources, removes duplicates, and learns from user interactions.",
-          "stack": "Go, PostgreSQL, pgvector, Redis, ONNX, Flutter",
+          "stack": "Go, PostgreSQL, Redis, Flutter",
           "links": [
             { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.gazeta" }
           ]

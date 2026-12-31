@@ -1,10 +1,10 @@
-/* Full-Stack / Backend CV accent theme. Layout lives in base.css. */
+/* Full-Stack CV accent theme (Classic serif layout lives in base.css). */
 :root {
-  --ink: #131c2b;
-  --ink-soft: #253041;
-  --ink-muted: #596575;
   --accent: #1d3f73;
-  --rule: #c7d0dc;
-  --rule-strong: #131c2b;
-  --divider: #b5bfcc;
+  --accent-text: #18345e;
+  --ink: #171f2b;
+  --text: #26303d;
+  --sub: #364150;
+  --muted: #556170;
+  --rule: #c5cdd8;
 }

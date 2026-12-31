@@ -1,74 +1,71 @@
 /* ============================================================
-   Shared standard single-column CV stylesheet (Amanuel Tito)
-   Visual reference: classic centered executive CV
-   Theme variables overridden per variant in style.css
+   Shared Classic CV stylesheet (Amanuel Tito)
+   Modeled after the classic serif template in j/backend/src/cv
+   Theme accent overridden per variant in style.css
    ============================================================ */
 
 @font-face {
-  font-family: 'Inter';
+  font-family: 'Source Serif 4';
   font-style: normal;
-  font-weight: 400;
-  src: url(../assets/fonts/inter-400.woff2) format('woff2');
+  font-weight: 200 900;
+  font-display: block;
+  src: url(../assets/fonts/source-serif-4-latin-wght-normal.woff2) format('woff2');
 }
 
 @font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 500;
-  src: url(../assets/fonts/inter-500.woff2) format('woff2');
-}
-
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 600;
-  src: url(../assets/fonts/inter-600.woff2) format('woff2');
-}
-
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 700;
-  src: url(../assets/fonts/inter-700.woff2) format('woff2');
+  font-family: 'Source Serif 4';
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: block;
+  src: url(../assets/fonts/source-serif-4-latin-wght-italic.woff2) format('woff2');
 }
 
 @page {
   size: A4;
-  margin: 0;
+  margin: 12mm 16mm;
 }
 
-* {
-  margin: 0;
-  padding: 0;
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
 :root {
-  --ink: #161d29;
-  --ink-soft: #262e3a;
-  --ink-muted: #5a6472;
   --accent: #1d3c6a;
-  --rule: #c8cfd9;
-  --rule-strong: #1d3c6a;
-  --divider: #b8c1cc;
+  --accent-text: #1d3c6a;
+  --ink: #1b2026;
+  --text: #2a3138;
+  --sub: #39424b;
+  --muted: #566069;
+  --rule: #c8ced4;
 }
 
-html,
-body {
-  width: 210mm;
-  background: #ffffff;
-  font-family: 'Inter', sans-serif;
-  font-size: 7.85pt;
-  line-height: 1.27;
-  color: var(--ink-soft);
+html {
+  font-size: 9.1pt;
   -webkit-print-color-adjust: exact;
-  -webkit-font-smoothing: antialiased;
+  print-color-adjust: exact;
+  text-size-adjust: 100%;
 }
 
-.page {
-  width: 210mm;
+body.tpl-classic {
+  margin: 0;
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-size: 0.98rem;
+  line-height: 1.42;
+  color: var(--ink);
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  text-rendering: optimizeLegibility;
   background: #ffffff;
-  padding: 6.5mm 12mm 6mm 12mm;
+}
+
+h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+  font-weight: inherit;
+}
+
+ul {
+  list-style: none;
 }
 
 a {
@@ -76,338 +73,250 @@ a {
   text-decoration: none;
 }
 
-.row-between {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 4mm;
+p, li {
+  orphans: 2;
+  widows: 2;
+}
+
+.entry, .pair, .skill, .line, .bullets li {
+  break-inside: avoid;
+}
+
+h2, h3 {
+  break-after: avoid;
+}
+
+/* Browser preview matches printed A4 margins */
+@media screen {
+  body.tpl-classic {
+    width: 210mm;
+    padding: 13mm 17mm;
+  }
+}
+
+@media print {
+  body.tpl-classic {
+    padding: 0;
+  }
 }
 
 /* ===================== HEADER ===================== */
 
-.cv-header {
+.tpl-classic .head {
   text-align: center;
-  padding-bottom: 1.8mm;
-  border-bottom: 1.1pt solid var(--rule-strong);
-  margin-bottom: 2mm;
+  padding-bottom: 0.85rem;
+  border-bottom: 1.4pt solid var(--accent);
 }
 
-.h-name {
-  font-size: 18.5pt;
-  font-weight: 700;
+.tpl-classic h1 {
+  font-size: 2.65rem;
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.012em;
   color: var(--ink);
-  letter-spacing: -0.2px;
-  line-height: 1.1;
 }
 
-.h-role {
-  font-size: 9.2pt;
-  font-weight: 500;
-  color: var(--accent);
-  margin-top: 0.7mm;
-  letter-spacing: 0.1px;
+.tpl-classic .title {
+  margin-top: 0.28rem;
+  font-size: 1.18rem;
+  font-style: italic;
+  color: var(--accent-text);
 }
 
-.h-contact {
-  margin-top: 1.6mm;
+.tpl-classic .contact-wrap {
+  margin-top: 0.65rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.7mm;
+  gap: 0.16rem;
 }
 
-.ct-row {
+.tpl-classic .contact {
   display: flex;
-  justify-content: center;
   flex-wrap: nowrap;
-  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
-.ct-item {
-  font-size: 7.35pt;
-  font-weight: 400;
-  color: var(--ink-soft);
-  padding: 0 2.3mm;
+.tpl-classic .contact li {
+  padding: 0 0.72rem;
   white-space: nowrap;
 }
 
-.ct-item + .ct-item {
-  border-left: 0.6pt solid var(--divider);
+.tpl-classic .contact li + li {
+  border-left: 0.6pt solid var(--rule);
 }
 
 /* ===================== SECTIONS ===================== */
 
-.section {
-  margin-bottom: 1.8mm;
+.tpl-classic section {
+  margin-top: 1.15rem;
 }
 
-.section:last-child {
-  margin-bottom: 0;
-}
-
-.section-title {
-  font-size: 8.75pt;
-  font-weight: 700;
-  color: var(--accent);
-  letter-spacing: 0.05px;
-  padding-bottom: 0.45mm;
-  margin-bottom: 0.95mm;
+.tpl-classic h2 {
+  font-size: 1.08rem;
+  font-weight: 650;
+  letter-spacing: 0.015em;
+  color: var(--accent-text);
+  padding-bottom: 0.2rem;
+  margin-bottom: 0.58rem;
   border-bottom: 0.6pt solid var(--rule);
 }
 
-.summary-text {
-  font-size: 7.85pt;
-  color: var(--ink-soft);
-  line-height: 1.32;
+.tpl-classic .para {
+  color: var(--text);
 }
 
-/* ===================== EXPERIENCE ===================== */
-
-.job {
-  margin-bottom: 1.4mm;
-  break-inside: avoid;
+.tpl-classic .para + .para {
+  margin-top: 0.3rem;
 }
 
-.job:last-child {
+/* ===================== ENTRIES ===================== */
+
+.tpl-classic .entry {
+  margin-bottom: 0.82rem;
+}
+
+.tpl-classic .entry:last-child {
   margin-bottom: 0;
 }
 
-.job-title {
-  font-size: 8.3pt;
-  font-weight: 700;
+.tpl-classic .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.tpl-classic .row > * {
+  min-width: 0;
+}
+
+.tpl-classic h3 {
+  font-size: 1.04rem;
+  font-weight: 650;
+  line-height: 1.3;
   color: var(--ink);
 }
 
-.job-dates {
-  font-size: 7.45pt;
-  font-weight: 500;
-  color: var(--ink-muted);
+.tpl-classic .when {
+  font-size: 0.9rem;
+  color: var(--muted);
   white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  flex: none;
 }
 
-.job-sub {
-  margin-top: 0.15mm;
+.tpl-classic .proj-links a {
+  color: var(--accent-text);
 }
 
-.job-company {
-  font-size: 7.75pt;
-  font-weight: 500;
-  color: var(--ink-muted);
+.tpl-classic .sub {
+  font-style: italic;
+  color: var(--sub);
+  font-size: 0.97rem;
 }
 
-.job-company a {
-  color: var(--ink-muted);
+.tpl-classic .sub span:last-child {
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
-.job-location {
-  font-size: 7.45pt;
-  color: var(--ink-muted);
-  white-space: nowrap;
+/* ===================== BULLETS ===================== */
+
+.tpl-classic .bullets {
+  margin-top: 0.28rem;
 }
 
-ul.bullets {
-  list-style-type: disc;
-  margin-top: 0.45mm;
-  padding-left: 4.1mm;
+.tpl-classic .bullets li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--text);
 }
 
-ul.bullets li {
-  font-size: 7.7pt;
-  color: var(--ink-soft);
-  line-height: 1.25;
-  margin-bottom: 0.25mm;
+.tpl-classic .bullets li + li {
+  margin-top: 0.16rem;
 }
 
-ul.bullets li:last-child {
-  margin-bottom: 0;
-}
-
-/* ===================== EDUCATION ===================== */
-
-.edu-degree {
-  font-size: 8.2pt;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.edu-dates {
-  font-size: 7.45pt;
-  font-weight: 500;
-  color: var(--ink-muted);
-  white-space: nowrap;
-}
-
-.edu-sub {
-  margin-top: 0.15mm;
-}
-
-.edu-school {
-  font-size: 7.75pt;
-  color: var(--ink-muted);
-}
-
-.edu-location {
-  font-size: 7.45pt;
-  color: var(--ink-muted);
-  white-space: nowrap;
-}
-
-.edu-meta {
-  font-size: 7.65pt;
-  color: var(--ink-soft);
-  margin-top: 0.3mm;
-}
-
-.edu-meta b {
-  font-weight: 600;
-  color: var(--ink);
+.tpl-classic .bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0.18rem;
+  top: 0.62em;
+  width: 0.26rem;
+  height: 0.26rem;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 /* ===================== SKILLS ===================== */
 
-.skills-grid {
+.tpl-classic .skill {
   display: grid;
-  grid-template-columns: 31.5mm 1fr;
-  column-gap: 3mm;
-  row-gap: 0.55mm;
-  align-items: start;
+  grid-template-columns: 11.4rem 1fr;
+  gap: 0 0.85rem;
 }
 
-.skill-label {
-  font-size: 7.7pt;
-  font-weight: 700;
+.tpl-classic .skill + .skill {
+  margin-top: 0.24rem;
+}
+
+.tpl-classic .skill strong {
+  font-weight: 650;
   color: var(--ink);
-  line-height: 1.26;
-}
-
-.skill-items {
-  font-size: 7.7pt;
-  color: var(--ink-soft);
-  line-height: 1.26;
 }
 
 /* ===================== PROJECTS ===================== */
 
-.proj {
-  margin-bottom: 0.95mm;
-  break-inside: avoid;
+.tpl-classic .tech {
+  margin-top: 0.1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-style: italic;
 }
 
-.proj:last-child {
-  margin-bottom: 0;
+.tpl-classic .more-work {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
-.proj-head {
-  align-items: baseline;
-  gap: 3mm;
-}
-
-.proj-title-line {
-  min-width: 0;
-}
-
-.proj-name {
-  font-size: 8pt;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.proj-stack {
-  font-size: 7.15pt;
-  font-weight: 400;
-  color: var(--ink-muted);
-  margin-left: 1.6mm;
-}
-
-.proj-links {
-  font-size: 7.2pt;
+.tpl-classic .more-work a {
+  color: var(--accent-text);
   font-weight: 500;
-  color: var(--ink-muted);
-  white-space: nowrap;
 }
 
-.proj-links a {
-  color: var(--accent);
-}
-
-.proj-desc {
-  font-size: 7.6pt;
-  color: var(--ink-soft);
-  line-height: 1.25;
-  margin-top: 0.15mm;
-}
-
-.more-work {
-  font-size: 7.2pt;
-  color: var(--ink-muted);
-  margin-top: 0.6mm;
-}
-
-.more-work a {
-  color: var(--accent);
-  font-weight: 500;
+.tpl-classic .page-group {
+  margin-top: 1.15rem;
 }
 
 /* ===================== PACKAGES ===================== */
 
-.pkg-line {
-  font-size: 7.75pt;
-  color: var(--ink-soft);
-  line-height: 1.28;
-}
-
-.pkg-line a {
-  color: var(--accent);
+.tpl-classic .pkg-line a {
+  color: var(--accent-text);
   font-weight: 500;
 }
 
-/* ===================== BOTTOM GRID ===================== */
+/* ===================== PAIR (CERTS + LANGUAGES) ===================== */
 
-.bottom-grid {
+.tpl-classic .pair {
   display: grid;
-  grid-template-columns: 1.85fr 1fr;
-  column-gap: 8mm;
-  align-items: start;
+  grid-template-columns: 1.55fr 1fr;
+  column-gap: 2.2rem;
   break-inside: avoid;
 }
 
-.cert-item {
-  font-size: 7.45pt;
-  line-height: 1.22;
-  margin-bottom: 0.38mm;
-  color: var(--ink-soft);
+.tpl-classic .line + .line {
+  margin-top: 0.32rem;
 }
 
-.cert-item:last-child {
-  margin-bottom: 0;
-}
-
-.cert-name {
-  font-weight: 600;
+.tpl-classic .line strong {
+  font-weight: 650;
   color: var(--ink);
 }
 
-.cert-meta {
-  color: var(--ink-muted);
-  font-weight: 400;
-}
-
-.lang-item {
-  font-size: 7.75pt;
-  line-height: 1.3;
-  margin-bottom: 0.55mm;
-  color: var(--ink-soft);
-}
-
-.lang-item:last-child {
-  margin-bottom: 0;
-}
-
-.lang-name {
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.lang-level {
-  color: var(--ink-muted);
+.tpl-classic .muted {
+  color: var(--muted);
+  font-size: 0.92rem;
 }

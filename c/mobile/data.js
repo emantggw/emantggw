@@ -12,7 +12,7 @@ const cvData = {
     { "label": "Medium", "text": "medium.com/@emantggw", "link": "https://medium.com/@emantggw" }
   ],
 
-  "summary": "Senior Mobile Application Developer specializing in Flutter and Android, with 4+ years of experience building scalable applications across fintech, e-commerce, and ERP. Experienced in digital wallets, lending solutions, POS hardware integration, and white-label architecture, with a proven track record of delivering production-ready products, including HuluBeje (50k+ downloads).",
+  "summary": "Senior Mobile Developer with 4+ years in Flutter, native hardware integration, and third-party APIs across fintech and commerce (HuluBeje, 50k+ downloads). Focused on problem solving, architecture decisions, and AI-assisted delivery across backend, web, and DevOps with whichever tool fits best.",
 
   "experience": [
     {
@@ -22,8 +22,8 @@ const cvData = {
       "dates": "Jan 2026 - Present",
       "location": "Addis Ababa",
       "bullets": [
-        "Develop IFB financing and partner-bank wallet applications with provider-specific finance requests, onboarding, KYC, and payments.",
-        "Deliver white-label, co-branded, and insurance applications on a shared Flutter core with partner-specific branding.",
+        "Build and integrate IFB financing and partner-bank wallet apps with third-party financial-provider, KYC, and payment APIs.",
+        "Deliver white-label, co-branded, and insurance applications on a shared Flutter core, deciding partner-specific customization patterns.",
         "Maintain Kacha's digital wallet and payment platform serving thousands of users."
       ]
     },
@@ -34,8 +34,8 @@ const cvData = {
       "dates": "Mar 2022 - Jan 2026",
       "location": "Addis Ababa",
       "bullets": [
-        "Led the mobile division, establishing architecture standards, reviewing code, and mentoring developers.",
-        "Built CNDroid Mobile POS with ERP integration and receipt printing, plus Kitchen Display and Cinema TV applications.",
+        "Led the mobile division, setting architecture standards, steering technical decisions, reviewing code, and mentoring developers.",
+        "Built CNDroid Mobile POS with native hardware receipt printing and embedded ERP integration, plus Kitchen Display and Cinema TV apps.",
         "Delivered HuluBeje (50k+ downloads) and its companion driver app, connecting customer ordering with last-mile delivery."
       ]
     }
@@ -50,11 +50,11 @@ const cvData = {
   },
 
   "skills": [
-    { "group": "Mobile Development", "items": ["Flutter", "Dart", "Kotlin", "Jetpack Compose", "Android (Java)", "iOS", "Play Store", "Firebase App Check"] },
-    { "group": "Architecture & State", "items": ["Clean Architecture", "MVVM", "Stacked", "Riverpod", "BLoC", "Provider"] },
-    { "group": "Financial Applications", "items": ["Digital Wallets", "Lending", "IFB Financing", "KYC", "Payments", "White-Label Apps"] },
-    { "group": "Backend & Integration", "items": ["REST APIs", "Go", "NestJS", "Firebase", "Supabase", "PostgreSQL", "pgvector", "Redis", "Docker", "Grafana"] },
-    { "group": "Engineering Practices", "items": ["Code Review", "Mentorship", "Automated Testing", "AI-Assisted & Spec-Driven Dev", "Custom AI Workflows"] }
+    { "group": "Core Mobile", "items": ["Flutter", "Dart", "Kotlin", "Jetpack Compose", "Android (Java)", "iOS", "White-Label Apps"] },
+    { "group": "Native & Integrations", "items": ["Platform Channels", "POS & Printer Hardware", "ERP Bridges", "Bank, KYC & Payment APIs"] },
+    { "group": "Architecture & Domain", "items": ["Clean Architecture", "MVVM", "Riverpod", "BLoC", "Stacked", "Digital Wallets", "Lending", "IFB"] },
+    { "group": "Backend, Web & Ops", "items": ["REST APIs", "Go", "NestJS", "Node.js", "Firebase", "Supabase", "PostgreSQL", "Redis", "Docker"] },
+    { "group": "AI & Leadership", "items": ["Problem Solving", "Spec-Driven Dev", "Custom AI Workflows", "Code Review", "Mentorship"] }
   ],
 
   "projectGroups": [
@@ -125,7 +125,7 @@ const cvData = {
         {
           "name": "Gazeta - Smart Feed Reader",
           "desc": "Multilingual feed app that aggregates multiple sources, removes duplicates, and learns from user interactions.",
-          "stack": "Flutter, Go, pgvector, Redis, ONNX",
+          "stack": "Flutter, Go, PostgreSQL, Redis",
           "links": [
             { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.terara.gazeta" }
           ]
